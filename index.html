@@ -1,62 +1,68 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1">
-  <title>书忆 · Android 下载</title>
-  <style>
-    body {
-      font-family: system-ui, sans-serif;
-      background: #f5f7f5;
-      color: #263b35;
-      margin: 0;
-      padding: 32px 20px;
-    }
-    main {
-      max-width: 560px;
-      margin: 12vh auto;
-      text-align: center;
-    }
-    h1 { font-size: 42px; }
-    p { color: #667870; line-height: 1.8; }
-    a.download {
-      display: inline-block;
-      padding: 14px 28px;
-      background: #27645a;
-      color: white;
-      border-radius: 14px;
-      text-decoration: none;
-      margin: 16px;
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>书忆</h1>
-    <p>记录阅读、电影与生活中的感想。</p>
-    <p id="version">Android 版本筹备中</p>
-    <a class="download" id="download"
-       href="#" hidden>下载 Android APK</a>
-    <p>免费安装 · 支持本地记录</p>
-  </main>
-  <script>
-    fetch('./latest.json', {cache: 'no-store'})
-      .then(r => {
-        if (!r.ok) throw Error('暂无版本');
-        return r.json();
-      })
-      .then(v => {
-        if (v.published === false) return;
-        if (!v.apkUrl || !v.versionName) return;
-        document.getElementById('version').textContent =
-          '最新版本：' + v.versionName;
-        const a = document.getElementById('download');
-        a.href = v.apkUrl;
-        a.hidden = false;
-      })
-      .catch(() => {});
-  </script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f4ed">
+    <meta name="description" content="书忆：记录读过的书、看过的电影，以及阅读与观影时的感想。">
+    <title>书忆 · 下载</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="brand" aria-label="书忆">
+        <div class="brand-mark" aria-hidden="true">书</div>
+        <div><p class="eyebrow">SHUYI</p><h1>书忆</h1></div>
+      </header>
+
+      <section class="hero" aria-labelledby="intro-title">
+        <h2 id="intro-title">把喜欢的故事，<br>慢慢记下来。</h2>
+        <p class="intro">记录阅读、电影与生活中的感想。</p>
+        <div class="release-card" aria-live="polite">
+          <div class="release-heading"><span class="status-dot"></span><span id="release-state">正在读取公开版本信息</span></div>
+          <p id="version-line" class="version-line">版本信息加载中…</p>
+          <ul id="release-notes" class="release-notes" hidden></ul>
+          <a id="download-button" class="button primary" href="#" hidden>下载 书忆app</a>
+          <p id="release-error" class="muted" hidden>暂时无法读取版本信息，请稍后重试。</p>
+        </div>
+      </section>
+
+      <p class="history-link-wrap"><a class="history-link" href="https://github.com/liurui412/shuyi-download/releases" target="_blank" rel="noopener noreferrer">查看历史版本</a></p>
+
+
+      <!-- <section class="screenshots" aria-label="应用界面预览">
+        <h2>应用界面</h2>
+        <p class="muted">暂无</p>
+      </section> -->
+
+      <section class="install">
+        <h2>安装说明</h2>
+        <ol><li>下载 APK 文件。</li><li>按系统提示允许本次安装并完成更新。</li></ol>
+        <p class="muted">Android 可能会提示允许来自当前浏览器或文件管理器的安装。请确认 APK 来自书忆官方发布页面。</p>
+      </section>
+
+      <section class="features" aria-label="书忆功能">
+        <h2>主要功能</h2>
+        <ul class="feature-list">
+          <li><strong>书籍与电影管理：</strong>记录已读、想读、已看、想看作品，支持评分、搜索、排序和分类管理。</li>
+          <li><strong>感想记录：</strong>随时记录阅读与观影感受，支持富文本编辑和多篇感想管理。</li>
+          <li><strong>个性化界面：</strong>提供多种主题配色，打造舒适的记录体验。</li>
+          <li><strong>作品导出：</strong>支持将书籍、电影及拾趣导出为 Word（DOCX）或 TXT 文件。</li>
+          <li><strong>本地数据备份与恢复：</strong>支持备份个人记录，方便保存和迁移数据。</li>
+          <li><strong>联网功能：</strong>集成作品联网搜索相关功能，具体可用性取决于网络及服务状态。</li>
+          <li><strong>版本更新检查：</strong>支持在应用内检查新版本，方便获取后续更新。</li>
+        </ul>
+      </section>
+
+      <section class="privacy">
+        <h2>隐私说明</h2>
+        <p>本网站不提供账号或数据库服务。应用检查更新时会访问本页面的公开版本清单；点击下载后会前往文件托管页面。你的书籍、电影、感想及本地数据库不会上传到此网站。</p>
+      </section>
+      <footer>
+        <span>© 2026 书忆 · 版权所有</span>
+        <span>开发者：祈年须尽欢、沈舣</span>
+      </footer>
+    </main>
+  </body>
 </html>
