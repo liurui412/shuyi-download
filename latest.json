@@ -1,16 +1,20 @@
-
 {
   "schemaVersion": 1,
-  "published": true,
-  "versionName": "1.0.0",
-  "versionCode": 18042,
+  "published": false,
+  "versionName": "1.1.0",
+  "versionCode": 18051,
   "releaseNotes": [
-    "欢迎你使用书忆首个正式版本",
-    "支持书籍、电影感想与拾趣记录",
-    "支持作品导出和本地数据备份",
-    "支持应用内检查更新"
+    "重大更新！书忆实现图片识别",
+    "每次更新之前请再完成一次备份！",
+    "开发者们共同优化app图标",
+    "新增多选，批量调整阅读时间，感想内容搜索",
+    "改进封面&图片识别裁剪",
+    "完善批量导入识别、去重",
+    "等等优化了使用体验，然后我在大雪节气里喝了一杯桂枣暖茶～",
+    "如果你看到这里请给开发者一句蒸蚌！",
+    "最后罗小黑战记学前篇完结撒花～"
   ],
-  "apkUrl": "https://github.com/liurui412/shuyi-download/releases/download/v1.0.0/shuyi-release-1.0.0-18042.apk",
-  "sha256": "A67B57B6BBAA855A3A34C3EF2B68D22410A9E34217953527B5D684528EBE4B5F",
+  "apkUrl": "https://github.com/liurui412/shuyi-download/releases/download/v1.1.0/shuyi-release-1.1.0-18051.apk",
+  "sha256": "813618B9A1B9E9A68FB156EA0D9595B211064ACC173DC9402912A17BA353F874",
   "mandatory": false
 }
