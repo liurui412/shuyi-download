@@ -1,17 +1,15 @@
 {
   "schemaVersion": 1,
-  "published": true,
-  "versionName": "1.2.0",
-  "versionCode": 18052,
+  "published": false,
+  "versionName": "1.2.1",
+  "versionCode": 18053,
   "releaseNotes": [
-    "书忆 v1.2.0 ",
-    "更新前请记得再次备份数据！！",
-    "新增文件夹分类视图",
-    "完善部分功能与交互细节",
-    "修复已发现的问题",
-    "好友功能还在摇篮里，亲爱的请再等一个月，解封"
+    "书忆 v1.2.1 · 作者视图",
+    "更新前请再次备份数据！",
+    "新增作者视图",
+    "紧急修复已知问题，提升应用稳定性",
   ],
-  "apkUrl": "https://github.com/liurui412/shuyi-download/releases/download/v1.2.0/shuyi-release-1.2.0-18052.apk",
-  "sha256": "4F8DDE19DFC4946D3F115BF189F27CA9C9E21024AB6A62F75E386586F20CC4E8",
+  "apkUrl": "https://github.com/liurui412/shuyi-download/releases/download/v1.2.1/shuyi-release-1.2.1-18053.apk",
+  "sha256": "E37C523A3FB125EB5C56C51DC62E4B3B89E7458F5414D21A55FA3FFCD11F550F",
   "mandatory": false
 }
